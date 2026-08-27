@@ -1,6 +1,4 @@
-package model;
-
-import model.Funcionario;
+package model.Exercicio8;
 
 public class Recepcionista extends Funcionario {
     private String turno;

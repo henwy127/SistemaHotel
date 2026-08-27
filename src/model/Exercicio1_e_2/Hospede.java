@@ -1,6 +1,5 @@
-package model;
+package model.Exercicio1_e_2;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public class Hospede {

@@ -1,6 +1,6 @@
-package model;
+package model.Exercicio3;
 
-public class CafeDaManha extends ServicoHotel{
+public class CafeDaManha extends ServicoHotel {
 
     @Override
     public double calcularPreco(){

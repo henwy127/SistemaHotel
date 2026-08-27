@@ -1,4 +1,4 @@
-package model;
+package model.Exercicio3;
 
 public class ServicoHotel {
 

@@ -1,4 +1,4 @@
-package model;
+package model.Exercicio8;
 
 public class Reserva {
     public void fazerReserva(String nomeHospede) {

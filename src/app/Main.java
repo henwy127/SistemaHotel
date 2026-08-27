@@ -1,12 +1,5 @@
 package app;
 
-import model.Disponibilidade;
-import model.Hotel;
-import model.Quarto;
-import model.Tipo;
-import model.Hospede;
-import utils.ComparadorPorPreco;
-
 public class Main {
 
 	public static void main(String[] args) {
