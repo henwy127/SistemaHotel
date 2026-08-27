@@ -1,17 +1,23 @@
 package model.Exercicio8;
 
+import model.Exercicio17.StatusReserva;
+
 public class Reserva {
-    public void fazerReserva(String nomeHospede) {
-        System.out.println("Reserva feita para: " + nomeHospede);
+    private int codigo;
+    private String hospede;
+    private StatusReserva status;
+
+    public Reserva(int codigo, String hospede, StatusReserva status) {
+        this.codigo = codigo;
+        this.hospede = hospede;
+        this.status = status;
     }
 
-    public void fazerReserva(String nomeHospede, int quantidadeDias) {
-        System.out.println("Reserva feita para: " + nomeHospede +
-                " por " + quantidadeDias + " dias.");
-    }
-
-    public void fazerReserva(String nomeHospede, int quantidadeDias, boolean cafeDaManha) {
-        System.out.println("Reserva feita para: " + nomeHospede +
-                " por " + quantidadeDias + " dias. Café da manhã: " + cafeDaManha);
+    @Override
+    public String toString() {
+        return "Reserva: " +
+                "Codigo: " + codigo +
+                ", Hóspede: " + hospede +
+                ", Status: " + status ;
     }
 }

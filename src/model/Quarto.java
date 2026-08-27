@@ -14,12 +14,16 @@ public class Quarto {
 	public Quarto(int numero) {
 		this.numero = numero;
 	}
-	
-	
-	public Quarto(int numero, 
-			double valorDiaria, 
-			Tipo tipo,
-			Disponibilidade disponibilidade) {
+
+	public Quarto(int numero, Tipo tipo) {
+		this.tipo = tipo;
+		this.numero = numero;
+	}
+
+	public Quarto(int numero,
+	              double valorDiaria,
+	              Tipo tipo,
+	              Disponibilidade disponibilidade) {
 		this.numero = numero;
 		this.valorDiaria = valorDiaria;
 		this.tipo = tipo;

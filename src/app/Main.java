@@ -13,6 +13,11 @@ public class Main {
             Conceito: Sobrescrita de Métodos
              A subclasse recria um metodo existente
              na classe pai de mesmo nome e retorno
+
+             Exercicio 16
+             List lista é uma lista sem tipo definido. Dessa forma podendo abrigar qualquer tipo de objeto.
+
+             List<Quarto> lista é uma lista tipada. Isso quer dizer que ela aceita apenas objetos do tipo Quarto.
 		 */
 	}
 
