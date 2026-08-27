@@ -18,6 +18,20 @@ public class Main {
              List lista é uma lista sem tipo definido. Dessa forma podendo abrigar qualquer tipo de objeto.
 
              List<Quarto> lista é uma lista tipada. Isso quer dizer que ela aceita apenas objetos do tipo Quarto.
+
+             Exercicio 24
+
+             compare(q1, q2) < 0 : Significa que q1 deve vir antes de q2 na ordenação.
+
+             compare(q1, q2) == 0: Significa que q1 e q2 são considerados equivalentes para a ordenação.
+
+             compare(q1, q2) > 0: Significa que q1 deve vir depois de q2 na ordenação.
+
+             Comparator
+             É quem define a regra de comparação.
+
+             sort()
+             É quem realmente ordena a lista.
 		 */
 	}
 
